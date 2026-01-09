@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply transition-colors duration-300 bg-white text-dark;
+  }
+
+  /* Force Dark Mode - Aggressive */
+  html.dark body,
+  html.dark #root,
+  html.dark .section-container,
+  html.dark [class*="bg-white"],
+  html.dark [class*="bg-gray-50"],
+  html.dark [class*="bg-gray-100"] {
+    background-color: #1A1A1A !important;
+    color: #F5F5F5 !important;
+  }
+
+  html.dark .bg-gray-900,
+  html.dark .dark\:bg-gray-900,
+  html.dark [class*="bg-gray-900"] {
+    background-color: #0F0F0F !important;
+  }
+
+  html.dark header,
+  html.dark [class*="backdrop-blur"] {
+    background-color: rgba(18, 18, 18, 0.8) !important;
+  }
+
+  html.dark h1,
+  html.dark h2,
+  html.dark h3,
+  html.dark h4,
+  html.dark p,
+  html.dark span:not(.text-primary),
+  html.dark label,
+  html.dark input,
+  html.dark textarea,
+  html.dark [class*="text-gray-"],
+  html.dark [class*="text-dark"] {
+    color: #F5F5F5 !important;
+  }
+
+  html.dark input,
+  html.dark textarea {
+    background-color: #151515 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+  }
+
+  html.dark [class*="border-"] {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+  }
+
+  html.dark .shadow-xl,
+  html.dark .shadow-2xl,
+  html.dark [class*="shadow-"] {
+    box-shadow: none !important;
+  }
+
+  /* Component Specifics */
+  html.dark .group.relative.bg-white,
+  html.dark .bg-white.dark\:bg-gray-900,
+  html.dark [class*="bg-white"] {
+    background-color: #1A1A1A !important;
+  }
+
+  html.dark .bg-gray-50,
+  html.dark .dark\:bg-gray-900,
+  html.dark [class*="bg-gray-50"] {
+    background-color: #151515 !important;
+  }
+}
+
+/* Strict Scroll Prevention */
+html,
+body,
+#root {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  width: 100% !important;
+  position: relative;
+}
+
+/* Mobile Nav Active States */
+.active-nav-item {
+  color: #FFC83D !important;
+}
+
+.active-nav-item .nav-icon-wrapper {
+  transform: translateY(-2px);
+}
+
+.active-nav-item .active-indicator {
+  transform: translateX(-50%) scale(1) !important;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-primary text-dark font-bold text-sm tracking-wider uppercase rounded-full hover:bg-yellow-400 transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center justify-center gap-2;
+  }
+
+  .btn-outline {
+    @apply px-8 py-3 border-2 border-primary text-primary font-bold text-sm tracking-wider uppercase rounded-full hover:bg-primary hover:text-dark transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2;
+  }
+
+  .section-container {
+    @apply min-h-screen w-full flex flex-col justify-center px-4 md:px-12 lg:px-24 py-20 transition-colors duration-300;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary rounded-full hover:bg-yellow-500;
+}
