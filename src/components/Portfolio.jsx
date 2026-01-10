@@ -12,15 +12,15 @@ const Portfolio = ({ activeTab }) => {
     }, [activeTab]);
 
     const projects = [
-        { id: 1, cat: 'design', title: 'Cosmétique Brand', img: 'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?q=80&w=1887&auto=format&fit=crop' },
-        { id: 2, cat: 'photography', title: 'Nocturnal Streets', img: 'https://images.unsplash.com/photo-1601058268499-e52658b97987?q=80&w=1887&auto=format&fit=crop' },
-        { id: 3, cat: 'design', title: 'Art Exhibition', img: 'https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=1974&auto=format&fit=crop' },
-        { id: 4, cat: 'photography', title: 'Natural Elegance', img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop' },
-        { id: 5, cat: 'design', title: 'Music App UI', img: 'https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=2070&auto=format&fit=crop' },
-        { id: 6, cat: 'photography', title: 'Studio Portrait', img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1888&auto=format&fit=crop' },
-        { id: 7, cat: 'photography', title: 'Kinshasa Vibes', img: 'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?q=80&w=2070&auto=format&fit=crop' },
-        { id: 8, cat: 'design', title: 'Minimalist Poster', img: 'https://images.unsplash.com/photo-1557683311-eac922347aa1?q=80&w=2029&auto=format&fit=crop' },
-        { id: 9, cat: 'photography', title: 'Sunset Magic', img: 'https://images.unsplash.com/photo-1470252649358-96f3c8024219?q=80&w=2070&auto=format&fit=crop' },
+        { id: 1, cat: 'design', title: 'Marque Cosmétique', img: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=1887&auto=format&fit=crop' },
+        { id: 2, cat: 'photography', title: 'Rues Nocturnes', img: 'https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=2113&auto=format&fit=crop' },
+        { id: 3, cat: 'design', title: 'Exposition d\'Art', img: 'https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=1887&auto=format&fit=crop' },
+        { id: 4, cat: 'photography', title: 'Élégance Naturelle', img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1920&auto=format&fit=crop' },
+        { id: 5, cat: 'design', title: 'UI App Musique', img: 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=2070&auto=format&fit=crop' },
+        { id: 6, cat: 'photography', title: 'Portrait Studio', img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1964&auto=format&fit=crop' },
+        { id: 7, cat: 'photography', title: 'Vibrations Kinshasa', img: 'https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?q=80&w=2083&auto=format&fit=crop' },
+        { id: 8, cat: 'design', title: 'Poster Minimaliste', img: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071&auto=format&fit=crop' },
+        { id: 9, cat: 'photography', title: 'Magie du Coucher de Soleil', img: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2070&auto=format&fit=crop' },
     ];
 
     const filteredProjects = projects.filter(p => filter === 'all' || p.cat === filter);

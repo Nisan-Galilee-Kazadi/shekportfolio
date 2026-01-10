@@ -3,7 +3,7 @@ import { Camera, PenTool, Moon, Sun } from 'lucide-react';
 
 const Header = ({ toggleTheme, isDarkMode, activeSpecialty, onExplore }) => {
     return (
-        <header className="fixed top-0 inset-x-0 h-20 bg-white/80 dark:bg-dark/80 backdrop-blur-xl z-[60] flex items-center justify-between px-4 md:px-12 border-b border-gray-100 dark:border-gray-800 transition-all duration-300 md:pr-20 overflow-hidden">
+        <header className="fixed top-0 inset-x-0 h-20 bg-white/80 dark:bg-dark/80 backdrop-blur-xl z-[60] flex items-center justify-between px-4 md:px-12 border-b border-gray-100 dark:border-gray-800 transition-all duration-300 md:pr-28 overflow-hidden">
             <div className="flex items-center gap-4">
                 <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-dark font-black text-xl shadow-lg shadow-primary/20 rotate-3 hover:rotate-0 transition-transform cursor-pointer">
                     S

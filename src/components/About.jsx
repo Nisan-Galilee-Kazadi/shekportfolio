@@ -7,8 +7,8 @@ const About = ({ activeTab, artistName }) => {
 
     const images = {
         default: "https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=1899&auto=format&fit=crop",
-        design: "https://images.unsplash.com/photo-1561070791-2dd2f2904521?q=80&w=1935&auto=format&fit=crop",
-        photography: "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?q=80&w=1974&auto=format&fit=crop"
+        design: "https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=1899&auto=format&fit=crop",
+        photography: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070&auto=format&fit=crop"
     };
 
     return (

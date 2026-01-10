@@ -64,7 +64,7 @@ function App() {
         activeSpecialty={activeSpecialty}
       />
 
-      <main className="w-full md:pr-20 pt-20 pb-20 md:pt-20 md:pb-0">
+      <main className="w-full md:pr-28 pt-20 pb-20 md:pt-20 md:pb-0">
         <Hero onExplore={handleExplore} artistName="Shek Mpoyi" />
         <About activeTab={activeSpecialty} artistName="Shek Mpoyi" />
         <Resume />
@@ -72,8 +72,19 @@ function App() {
         <Contact />
       </main>
 
-      <footer className="bg-gray-100 dark:bg-[#111] text-gray-500 py-12 pb-44 md:pb-12 text-center md:pr-20 text-sm transition-colors duration-300">
-        <p className="font-bold tracking-widest">&copy; {new Date().getFullYear()} SHEK MPOYI. ALL RIGHTS RESERVED.</p>
+      <footer className="bg-gray-100 dark:bg-[#111] text-gray-500 py-12 pb-44 md:pb-12 text-center md:pr-28 text-sm transition-colors duration-300">
+        <p className="font-bold tracking-widest">
+          &copy; {new Date().getFullYear()} SHEK MPOYI Portfolio by{' '}
+          <a
+            href="https://galileokzadidev.netlify.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary transition-colors duration-300"
+          >
+            Nisan Galilee Kazadi
+          </a>
+          . ALL RIGHTS RESERVED.
+        </p>
       </footer>
     </div>
   );
