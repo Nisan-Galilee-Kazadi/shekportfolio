@@ -19,7 +19,7 @@ const Sidebar = ({ toggleTheme, isDarkMode, activeSpecialty, onExplore }) => {
             </div> */}
 
             {/* Navigation */}
-            <nav className="flex flex-col gap-6">
+            <nav className="flex flex-col gap-6 pt-28">
                 {menuItems.map((item) => (
                     <Link
                         key={item.id}
