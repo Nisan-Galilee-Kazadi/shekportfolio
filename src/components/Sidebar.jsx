@@ -1,5 +1,5 @@
 import React from 'react';
-import { Home, User, FileText, Briefcase, MessageSquare, Camera, PenTool, Moon, Sun } from 'lucide-react';
+import { Home, User, FileText, Briefcase, MessageSquare, Camera, PenTool } from 'lucide-react';
 import { Link } from 'react-scroll';
 
 const Sidebar = ({ toggleTheme, isDarkMode, activeSpecialty, onExplore }) => {
@@ -40,13 +40,6 @@ const Sidebar = ({ toggleTheme, isDarkMode, activeSpecialty, onExplore }) => {
 
             {/* Bottom Actions */}
             <div className="flex flex-col gap-4 items-center">
-                <button
-                    onClick={toggleTheme}
-                    className="p-3 rounded-xl bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-primary hover:text-dark transition-all shadow-sm border border-gray-100 dark:border-gray-700 active:scale-95"
-                >
-                    {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
-                </button>
-                <div className="h-10 w-[1px] bg-gray-200 dark:bg-gray-700 my-2"></div>
                 <div className="flex flex-col gap-4 text-gray-400">
                     <button
                         onClick={() => onExplore('photography')}

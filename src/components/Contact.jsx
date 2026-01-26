@@ -41,7 +41,7 @@ const Contact = () => {
                 </div>
 
                 {/* Form */}
-                <div className="w-full lg:w-8/12 bg-white dark:bg-gray-900 p-12 rounded-[2.5rem] shadow-2xl border border-gray-100 dark:border-gray-800">
+                <div className="w-full lg:w-8/12 bg-white dark:bg-gray-900 px-6 py-12 rounded-[2.5rem] shadow-2xl border border-gray-100 dark:border-gray-800">
                     <form className="grid grid-cols-1 md:grid-cols-2 gap-8" onSubmit={(e) => e.preventDefault()}>
                         <div className="flex flex-col gap-2">
                             <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest pl-2">Nom Complet</label>
@@ -61,18 +61,18 @@ const Contact = () => {
                         </div>
 
                         <div className="md:col-span-2 pt-4">
-                            <button type="submit" className="btn-primary w-full md:w-auto px-12 py-5 text-base shadow-primary/30">
-                                ENVOYER LE MESSAGE
+                            <button type="submit" className="btn-primary w-full rounded-[18px] md:w-auto px-12 py-5 text-base shadow-primary/30">
+                                ENVOYER
                                 <Send size={20} className="ml-2" />
                             </button>
                         </div>
                     </form>
                 </div>
             </div>
-
+{/* 
             <div className="mt-32 text-center text-gray-300 dark:text-gray-800 select-none">
                 <span className="text-9xl md:text-[15rem] font-black tracking-tighter opacity-10">SHEK MPOYI</span>
-            </div>
+            </div> */}
         </section>
     );
 };

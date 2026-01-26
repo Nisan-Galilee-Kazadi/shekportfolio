@@ -32,14 +32,14 @@ const Portfolio = ({ activeTab }) => {
                 <h2 className="text-5xl md:text-6xl font-black mb-8 dark:text-white">PROJETS RÉCENTS<span className="text-primary">.</span></h2>
 
                 {/* Filter Pills */}
-                <div className="flex flex-wrap justify-center gap-4 bg-gray-100 dark:bg-gray-900 p-2 rounded-full overflow-hidden border border-gray-200 dark:border-gray-800">
+                <div className="flex flex-wrap justify-center gap-4 bg-gray-100 dark:bg-gray-900 p-2 rounded-[18px] overflow-hidden border border-gray-200 dark:border-gray-800">
                     {['all', 'design', 'photography'].map((f) => (
                         <button
                             key={f}
                             onClick={() => setFilter(f)}
-                            className={`px-8 py-2 rounded-full text-xs font-black tracking-widest uppercase transition-all duration-300 ${filter === f
-                                ? 'bg-primary text-dark shadow-lg scale-105'
-                                : 'text-gray-400 dark:text-gray-500 hover:text-dark dark:hover:text-white'
+                            className={`px-8 py-2 rounded-[18px] text-xs font-black tracking-widest uppercase transition-all duration-300 ${filter === f
+                                ? 'bg-primary rounded-[18px] text-dark shadow-lg scale-105'
+                                : 'text-gray-400 rounded-[18px] dark:text-gray-500 hover:text-dark dark:hover:text-white'
                                 }`}
                         >
                             {f === 'photography' ? 'Photographie' : f === 'design' ? 'Design' : 'Tout'}

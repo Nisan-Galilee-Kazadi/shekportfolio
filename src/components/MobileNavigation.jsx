@@ -1,5 +1,5 @@
 import React from 'react';
-import { Home, User, FileText, Briefcase, MessageSquare, Moon, Sun, Camera, PenTool } from 'lucide-react';
+import { Home, User, FileText, Briefcase, MessageSquare } from 'lucide-react';
 import { Link } from 'react-scroll';
 
 const MobileNavigation = ({ activeSpecialty }) => {

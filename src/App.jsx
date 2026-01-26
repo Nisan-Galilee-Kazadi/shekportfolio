@@ -59,7 +59,7 @@ function App() {
         isDarkMode={isDarkMode}
         activeSpecialty={activeSpecialty}
         onExplore={handleExplore}
-      />
+      />s
       <MobileNavigation
         activeSpecialty={activeSpecialty}
       />
@@ -72,9 +72,9 @@ function App() {
         <Contact />
       </main>
 
-      <footer className="bg-gray-100 dark:bg-[#111] text-gray-500 py-12 pb-44 md:pb-12 text-center md:pr-28 text-sm transition-colors duration-300">
-        <p className="font-bold tracking-widest">
-          &copy; {new Date().getFullYear()} SHEK MPOYI Portfolio by{' '}
+      <footer className="bg-gray-100 text-[12px] dark:bg-[#111] text-gray-500 py-12 pb-32 md:pb-12 text-center md:pr-28 text-sm transition-colors duration-300">
+        <p className="font-[100] tracking-widest">
+          &copy; {new Date().getFullYear()} SHEK MPOYI Portfolio <br /> by{' '}
           <a
             href="https://galileokzadidev.netlify.app"
             target="_blank"
@@ -83,7 +83,7 @@ function App() {
           >
             Nisan Galilee Kazadi
           </a>
-          . ALL RIGHTS RESERVED.
+          . tout droit reservé.
         </p>
       </footer>
     </div>
